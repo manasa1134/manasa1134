@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">Manasa Kannemoni — Data Analyst and Business Intelligence</title>
+<title id="title">Manasa Kannemoni — Aspiring Data Analyst</title>
 <desc id="desc">Professional data analytics banner featuring Excel, SQL, Python and Power BI.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06152f"/><stop offset=".55" stop-color="#0b2d5b"/><stop offset="1" stop-color="#06152f"/></linearGradient>
@@ -10,7 +10,7 @@
 <g fill="#38bdf8" opacity=".65"><circle cx="1090" cy="48" r="4"/><circle cx="1130" cy="48" r="4"/><circle cx="1170" cy="48" r="4"/><circle cx="1090" cy="88" r="4"/><circle cx="1130" cy="88" r="4"/><circle cx="1170" cy="88" r="4"/></g>
 <text x="72" y="112" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="53" font-weight="700" letter-spacing="1">MANASA KANNEMONI</text>
 <rect x="74" y="137" width="570" height="4" rx="2" fill="url(#accent)"/>
-<text x="74" y="190" fill="#a5f3fc" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="600" letter-spacing="2">DATA ANALYST  |  BUSINESS INTELLIGENCE</text>
+<text x="74" y="190" fill="#a5f3fc" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="600" letter-spacing="2">ASPIRING DATA ANALYST</text>
 <text x="76" y="239" fill="#e2e8f0" font-family="Arial,Helvetica,sans-serif" font-size="23">Excel  •  SQL  •  Python  •  Power BI</text>
 <g transform="translate(790 72)" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
 <path d="M0 170V120H40V170M62 170V88H102V170M124 170V55H164V170M186 170V20H226V170"/>
