@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Manasa Kannemoni — Data Analyst and Business Intelligence" width="100%" />
+  <img src="https://raw.githubusercontent.com/manasa1134/manasa1134/main/assets/profile-banner.svg" alt="Manasa Kannemoni — Data Analyst and Business Intelligence" width="100%" />
 </div>
 
 <h1 align="center">Hi, I'm Manasa Kannemoni 👋</h1>
